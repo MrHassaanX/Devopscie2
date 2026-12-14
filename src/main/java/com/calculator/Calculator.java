@@ -21,6 +21,11 @@ public class Calculator {
         return a / b;
     }
 
+    // Intentional reliability issue for SonarQube demonstration
+    public boolean checkValue(int number) {
+        return number == number;
+    }
+
     public static void main(String[] args) {
         Calculator calc = new Calculator();
 
